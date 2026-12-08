@@ -181,7 +181,7 @@ For licensing or support inquiries:
 
 ## User manual
 
-[read the user manual in English or other language via Google Translate](https://translate.google.com/translate?hl=en&sl=fr&tl=en&u=https://vigaworld-fr.github.io/ViGAWorld-ViGAPhone/main/MANUEL-UTILISATEUR.html)
+[read the user manual in English or other language via Google Translate](https://translate.google.com/translate?hl=en&sl=fr&tl=en&u=https://vigaworld-fr.github.io/ViGAWorld-ViGAPhone/main/MANUEL-UTILISATEUR-V2.html)
 
 <p id="Installation-en"></p>
 
@@ -370,7 +370,7 @@ For licensing or support inquiries:
 
 ## Manuel utilisateur
 
-[Lire le manuel utilisateur](https://vigaworld-fr.github.io/ViGAWorld-ViGAPhone/main/MANUEL-UTILISATEUR.html)
+[Lire le manuel utilisateur](https://vigaworld-fr.github.io/ViGAWorld-ViGAPhone/main/MANUEL-UTILISATEUR-V2.html)
 
 <p id="Installation-fr"></p>
 
