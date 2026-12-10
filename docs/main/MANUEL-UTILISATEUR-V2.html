@@ -7,7 +7,7 @@
 	<meta name="author" content="TualatriX"/>
 	<meta name="created" content="2008-02-15T12:08:28"/>
 	<meta name="changedby" content="Vincent GACOUGNOLLE"/>
-	<meta name="changed" content="2026-12-10T20:28:39.308522789"/>
+	<meta name="changed" content="2026-12-10T20:37:41.012681629"/>
 	<meta name="Info 1" content=""/>
 	<meta name="Info 2" content=""/>
 	<meta name="Info 3" content=""/>
@@ -2097,10 +2097,11 @@ D=Droite, E=Exponentielle ou puissance gamma,
 			<font face="Arial, sans-serif"><span style="text-decoration: none">Puissance
 			du gamma de la courbe de vélocité Exponentielle, la valeur de
 			1.0 est neutre dans ce cas la conversion n'a pas d'effet et la
-			courbe est Droite, si &lt;&lt; 1.0 la variation de frappe donnera
-			toujours une note forte, si &gt;&gt;1.0 les notes faibles seront
-			très faibles et les notes moyennes à fortes auront une dynamique
-			plus espacée ; la norme General MIDI propose 2 par défaut</span></font></p>
+			courbe est Droite, si inférieure à 1.0 la variation de frappe
+			donnera toujours une note forte, si supérieure à 1.0 les notes
+			faibles seront très faibles et les notes moyennes à fortes
+			auront une dynamique plus espacée ; la norme General MIDI propose
+			2 par défaut</span></font></p>
 		</td>
 	</tr>
 	<tr valign="top">
@@ -2296,14 +2297,17 @@ exemple: UbuntuMono Nerd
 		<td width="136" style="background: transparent; border-top: none; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000; padding: 0cm"><p align="left" style="text-decoration: none">
 			<font face="Arial, sans-serif"><span style="text-decoration: none">6</span></font></p>
 		</td>
-		<td width="691" style="background: transparent; border-top: none; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000; padding: 0cm"><p align="left" style="text-decoration: none">
-			<font face="Arial, sans-serif"><span style="text-decoration: none">seuil
-			de précision d'accordage qui doit être atteint pour que les
-			notes suivantes soient affichées par l'Assistant d'accordage,
-			mesure en cents, à partir de ce seuil et au-dessus la note en
-			cours d'accordage est considérée non accordée et les notes qui
-			en dépendent ne peuvent pas être accordées ; les accordeurs
-			professionnels pourront passer sa valeur à 3</span></font></p>
+		<td width="691" style="background: transparent; border-top: none; border-bottom: 1px solid #000000; border-left: 1px solid #000000; border-right: 1px solid #000000; padding: 0cm"><p>
+			<span style="text-decoration: none"><font face="Arial, sans-serif"><span style="text-decoration: none">seuil
+			de précision d'accordage</span></font></span><span style="text-decoration: none"><font face="Arial, sans-serif"><span style="text-decoration: none">
+			</span></font></span><span style="text-decoration: none"><font face="Arial, sans-serif"><span style="text-decoration: none">m</span></font></span><span style="text-decoration: none"><font face="Arial, sans-serif"><span style="text-decoration: none">esur</span></font></span><span style="text-decoration: none"><font face="Arial, sans-serif"><span style="text-decoration: none">é</span></font></span><span style="text-decoration: none"><font face="Arial, sans-serif"><span style="text-decoration: none">
+			en cents qui doit être atteint pour que les notes suivantes
+			soient affichées par l'Assistant d'accordage</span></font></span><span style="text-decoration: none"><font face="Arial, sans-serif"><span style="text-decoration: none">
+			; </span></font></span><span style="text-decoration: none"><font face="Arial, sans-serif"><span style="text-decoration: none">à
+			partir de ce seuil et au-dessus la note en cours d'accordage est
+			considérée non accordée et les notes qui en dépendent ne
+			peuvent pas être accordées ; les accordeurs professionnels
+			pourront passer sa valeur à 3</span></font></span></p>
 		</td>
 	</tr>
 	<tr valign="top">
@@ -2430,7 +2434,7 @@ réverbérations chacune définie par: le canal d'entrée, le canal
 de sortie, le délai, l'amplitude en dB. Il faut ainsi définir une
 liste de toutes les réverbérations jusqu'à extinction, avec une
 amplitude décroissante linéairement en fonction du temps. La
-première amplitude doit être inférieure à -6dB, voir -12dB, pour
+première amplitude doit être inférieure à -6dB, voire -12dB, pour
 ne pas gêner le son direct.</font></font></p>
 <p style="margin-bottom: 0cm"><br/>
 
@@ -2494,7 +2498,7 @@ lignes suivantes, exemple : </font></font>
 <p style="margin-bottom: 0cm"><font face="Arial, sans-serif"><font size="3" style="font-size: 12pt">	G&amp;D&amp;0.079&amp;-7.2</font></font></p>
 <p style="margin-bottom: 0cm"><font face="Arial, sans-serif"><font size="3" style="font-size: 12pt">	D&amp;G&amp;0.101&amp;-7.5</font></font></p>
 <p style="margin-bottom: 0cm"><font face="Arial, sans-serif"><font size="3" style="font-size: 12pt">-
-dernière ligne optionnelle générant un echo avec l'amplitude
+dernière ligne optionnelle générant un écho avec l'amplitude
 indiquée, </font></font>
 </p>
 <p style="margin-bottom: 0cm"><font face="Arial, sans-serif"><font size="3" style="font-size: 12pt">	exemple1
@@ -2507,7 +2511,7 @@ indiqué</font></font></p>
 <p style="margin-bottom: 0cm"><font face="Arial, sans-serif"><font size="3" style="font-size: 12pt">		F&amp;B&amp;0.150&amp;-12.0</font></font></p>
 <p style="margin-bottom: 0cm"><font face="Arial, sans-serif"><font size="3" style="font-size: 12pt">-
 exemple complet le plus simple: sur le canal Droit une réverbération
-à 0,2s suivi d'un echo à 1,0s</font></font></p>
+à 0,2s suivi d'un écho à 1,0s</font></font></p>
 <p style="margin-bottom: 0cm"><font face="Arial, sans-serif"><font size="3" style="font-size: 12pt">CanalIn&amp;CanalOut&amp;Delai&amp;Amplitude</font></font></p>
 <p style="margin-bottom: 0cm"><font face="Arial, sans-serif"><font size="3" style="font-size: 12pt">D&amp;D&amp;0,2&amp;-3</font></font></p>
 <p style="margin-bottom: 0cm"><font face="Arial, sans-serif"><font size="3" style="font-size: 12pt">F&amp;B&amp;1&amp;-1</font></font></p>
