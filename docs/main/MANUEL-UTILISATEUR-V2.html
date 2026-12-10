@@ -7,7 +7,7 @@
 	<meta name="author" content="TualatriX"/>
 	<meta name="created" content="2008-02-15T12:08:28"/>
 	<meta name="changedby" content="Vincent GACOUGNOLLE"/>
-	<meta name="changed" content="2026-12-10T20:00:02.782819346"/>
+	<meta name="changed" content="2026-12-10T20:25:09.817564934"/>
 	<meta name="Info 1" content=""/>
 	<meta name="Info 2" content=""/>
 	<meta name="Info 3" content=""/>
@@ -540,7 +540,7 @@ avec un ou deux doigts</span><span style="font-weight: normal">.</span><span sty
 <p style="font-weight: normal"><font face="Arial, sans-serif">Cet
 écran se découpe en 3 zones:</font></p>
 <p style="font-weight: normal"><font face="Arial, sans-serif">- zone
-haute : plusieurs vue sont disponibles pour afficher les paramètres
+haute : plusieurs vues sont disponibles pour afficher les paramètres
 des notes ou le spectre temporel du son enregistré, ces vues se
 choisissent via un menu en cliquant sur le bouton &quot;Vue&quot; en
 haut à droite;</font></p>
@@ -551,9 +551,10 @@ l'instrument précédemment analysé et virtualisé;</font></p>
 <p style="font-weight: normal"><font face="Arial, sans-serif">- zone
 basse : le spectre fréquentiel du son enregistré et analysé en
 temps réel sur toute la plage de fréquences audibles avec zoom,
-affiche aussi le comparateur d'unisson pendant l'accordage soit un
-spectre fréquentiel centré sur la fréquence du partiel à accorder
-et sur la plage de deux demi-tons avec un zoom possible.</font></p>
+affiche aussi pendant l'accordage du piano le &quot;comparateur
+d'unisson&quot; qui est un spectre fréquentiel centré sur la
+fréquence du partiel à accorder et sur la plage de deux demi-tons
+avec un zoom possible.</font></p>
 <p style="margin-bottom: 0cm"><font face="Arial, sans-serif"><span style="font-weight: normal">L'affichage
 se fait sur</span><span style="font-weight: normal"> fond noir et
 texte blanc</span><span style="font-weight: normal"> par défaut</span><span style="font-weight: normal">
@@ -667,8 +668,8 @@ blanc : unisson parfait (écart inférieur à 0,5 cent)</font></p>
 <p style="margin-bottom: 0cm; font-weight: normal"><font face="Arial, sans-serif">Le
 rectangle plein est remplacé par une croix si la note n'est pas
 accordable quand sa note de référence n'a pas elle-même été
-accordée au préalable.C'est un guide visuel sur l'ordre d'accordage
-à respecter.</font></p>
+accordée au préalable. C'est un guide visuel sur l'ordre
+d'accordage à respecter.</font></p>
 <h3 class="western"><a name="__RefHeading___Toc26139_3138856609"></a><font face="Arial, sans-serif">2.1.1</font><font face="Arial, sans-serif">Les
 boutons permanents</font></h3>
 <p><font face="Arial, sans-serif">Bouton de bascule entre l'écran
@@ -787,10 +788,10 @@ pour signaler à l'utilisateur qu'il peut jouer la note suivante et
 ainsi de suite. Une marque rouge est affichée sur le clavier virtuel
 pour indiquer que la note a été capturée et le graphique des
 partiels apparaît en rouge dans la vue.</font></p>
-<p><font face="Arial, sans-serif">Si la mesure à échouer parce que
+<p><font face="Arial, sans-serif">Si la mesure a échoué parce que
 la fréquence de la note n'a pas été trouvée, sans doute car trop
 éloignée de sa fréquence cible, il est possible de modifier la
-fréquence de la note pour la faire correspondre au pic de fréquence
+fréquence de la note pour la faire correspondre au pic de fréquence,
 ce qui va relancer l'analyse et identifier la note.</font></p>
 <p><font face="Arial, sans-serif">Pendant cette activité, la
 modification de la fréquence de la note ou de ses partiels ne
@@ -799,10 +800,10 @@ calcul des fréquences cibles des notes ce qui permet de continuer à
 vérifier le bon alignement des pics de fréquences des partiels
 détectés.</font></p>
 <p><font face="Arial, sans-serif">Une fois la note la plus aiguë
-capturée, il est possible de contrôler et modifier les analyses
+capturée, il est possible de contrôler et de modifier les analyses
 spectrales, la position et la durée de la portion de son analysée,
-changer la fréquence du partiel 1 dont dépend la reconnaissance de
-la note et son analyse. Voir les chapitres sur les vues &quot;Mesure
+de changer la fréquence du partiel 1 dont dépend la reconnaissance
+de la note et son analyse. Voir les chapitres sur les vues &quot;Mesure
 de la signature acoustique&quot; et &quot;Spectrum&quot;.</font></p>
 <p><font face="Arial, sans-serif">Quand une signature est
 enregistrée, un bouton &quot;X&quot; apparaît dans le cadre de la
@@ -822,7 +823,7 @@ permet de modifier les partiels, leurs amplitudes et leur nombre.</font></p>
 les paramètres de la note</font></h3>
 <p><font face="Arial, sans-serif">Cette activité très technique
 mène à l'écran Texte, affiche la liste de tous les paramètres de
-la note et propose de se déplacer dans la liste et dans modifier les
+la note et propose de se déplacer dans la liste et d'en modifier les
 valeurs.</font></p>
 <h3 class="western"><a name="__RefHeading___Toc11631_3929286563"></a><font face="Arial, sans-serif">2.4.6</font><font face="Arial, sans-serif">Charge
 un Instrument</font></h3>
@@ -968,7 +969,7 @@ l'activité &quot;Mesure de la signature acoustique&quot;.</font></p>
 signature acoustique&quot;, procéder à la Capture Automatique du
 timbre de chaque note du piano réel en jouant une seule corde par
 note et en commençant par la note la plus basse, quand le timbre a
-été analysé et la note reconnue l'application passe
+été analysé et la note reconnue, l'application passe
 automatiquement à la note suivante. Jouer la note le plus longtemps
 possible permet de mesurer sa signature acoustique et son enveloppe
 sonore. Le bouton &quot;<span style="font-style: normal"><span style="font-weight: normal">Confirme
@@ -979,15 +980,14 @@ Instrument et le son des notes dans le fichier wav correspondant.</font></p>
 <p><font face="Arial, sans-serif">Si la courbe d'inharmonicité a une
 valeur discontinue, soit il y a un changement de registre dans les
 cordes, par exemple pour le piano le passage des notes basses
-mono&nbsp;corde aux notes bi&nbsp;cordes, soit la mesure est faussée.
-</font>
+monocordes aux notes bicordes, soit la mesure est faussée. </font>
 </p>
 <h4 class="western"><a name="__RefHeading___Toc24942_59708669"></a><font face="Arial, sans-serif"><b>Pour
 </b><b>corriger </b><b>une mesure </b><b>d'inharmonicité </b><b>faussée</b></font></h4>
 <p><font face="Arial, sans-serif">Deux possibilités:</font></p>
 <p><font face="Arial, sans-serif">- modifier la plage d'analyse dans
 la vue &quot;Spectre temporel&quot;;</font></p>
-<p><font face="Arial, sans-serif">- modifier du taux d'inharmonicité
+<p><font face="Arial, sans-serif">- modifier le taux d'inharmonicité
 en activant les boutons &quot;Modifie&quot; et le bouton affichant le
 taux d'inharmonicité, cela va afficher dans la vue &quot;Spectre
 fréquentiel&quot; les partiels calculés par le taux d'inharmonicité
@@ -1016,7 +1016,7 @@ pour les anglophones, c'est l'octave de référence.</font></p>
 des segments de droites bleu clair dont la longueur varie en fonction
 de l'amplitude du partiel.</font></p>
 <p><font face="Arial, sans-serif">Pour les notes inférieures à
-l'octave de référence, les partiels 2 4 8 son dessinés, pour
+l'octave de référence, les partiels 2 4 8 sont dessinés, pour
 chaque partiel la hauteur indique le battement en Hz avec le partiel
 1 de l'octave supérieure correspondante ; le partiel correspondant
 au partiel 1 de l'octave de référence est de couleur rose.</font></p>
@@ -1035,7 +1035,7 @@ le partiel en rose est celui de l'octave de référence.</font></p>
 inférieures à l'octave de référence est d'avoir les partiels
 également répartis autour de la ligne centrale, avec les partiels
 roses au plus proche de la ligne centrale.</font></p>
-<p><font face="Arial, sans-serif">L'objectif des notes aigus
+<p><font face="Arial, sans-serif">L'objectif des notes aiguës
 supérieures à l'octave de référence est d'avoir les partiels
 roses sur la ligne centrale ou légèrement au-dessus, ceci au moins
 pour les deux octaves suivant l'octave de référence.</font></p>
@@ -1229,7 +1229,7 @@ Quand une corde d'une note est mise en vibration pour la première
 fois, sa signature acoustique est mesurée puis verrouillée: elle ne
 sera pas altérée par les coups de marteau successifs ni par les
 accords de contrôle ; quand la signature acoustique est enregistrée
-et verrouillée, un bouton contenant l'icône d'un d'un cadenas fermé
+et verrouillée, un bouton contenant l'icône d'un cadenas fermé
 apparaît dans la vue et l'accordeur peut cliquer dessus pour annuler
 l'enregistrement et le refaire si besoin.</font></p>
 <p style="margin-bottom: 0cm; font-weight: normal"><br/>
@@ -1372,18 +1372,18 @@ l'application ViGAPhone, l’équipement est simplifié : plus besoin
 des bandes de feutre habituelles des accordeurs aussi appelées
 bandes de tempérament, obligatoires pour les réglages et contrôles
 faits en jouant des accords de tierce quarte quinte etc ; juste deux
-coins en feutre et une clé bien adaptée pour ne pas marquer les
-chevilles, et optionnellement un petit étouffoir à glisser entre 2
-cordes pour éviter de les toucher avec les doigts au risque de les
-faire s'oxyder, un onglet sera aussi utile pour jouer directement les
-cordes des extrêmes aigus. Jouer les accords de contrôle n'est plus
-utile puisque ViGAPhone permet d'accorder directement à la bonne
-fréquence chaque note en tenant compte de son inharmonicité et en
-tenant compte de l'inharmonicité de toutes les notes du piano
-mesurées pendant l'accordage ; c'est un gain de temps important et
-le résultat obtenu correspondra au résultat attendu et visualisé
-par la &quot;Courbe de qualité&quot; mise à jour en temps réel
-pendant l'accordage.</font></p>
+coins en feutre et une clé d'accord bien adaptée pour ne pas
+marquer les chevilles d'accord, et optionnellement un coin de feutre
+à glisser entre 2 cordes pour éviter de les toucher avec les doigts
+au risque de les faire s'oxyder, un onglet sera aussi utile pour
+pincer directement les cordes aiguës extrêmes. Jouer les accords de
+contrôle n'est plus utile puisque ViGAPhone permet d'accorder
+directement à la bonne fréquence chaque note en tenant compte de
+son inharmonicité et en tenant compte de l'inharmonicité de toutes
+les notes du piano mesurées pendant l'accordage ; c'est un gain de
+temps important et le résultat obtenu correspondra au résultat
+attendu et visualisé par la &quot;Courbe de qualité&quot; mise à
+jour en temps réel pendant l'accordage.</font></p>
 <p style="margin-bottom: 0cm"><br/>
 
 </p>
@@ -1416,19 +1416,20 @@ de la note courante.</font></p>
 
 </p>
 <p style="margin-bottom: 0cm"><font face="Arial, sans-serif">La note
-mono-corde basse peut être excitée avec son marteau ; la note bi-
-et tri-cordes peut être excitée avec son marteau plus étouffoirs,
-ou directement avec un onglet. Pour la note bi- et tri-cordes, seule
-la corde à accorder doit être excitée et les autres cordes
-étouffées pour <b>n'avoir qu'une seule corde vibrant à la fois</b><span style="font-weight: normal">
-; </span>choisir la corde de référence et étouffer les autres, la
-régler à la bonne fréquence, inutile de chercher à avoir une
-précision inférieure au 1/10 de Hz pour la corde de référence le
-résultat sera déjà parfait. Puis, régler les autres cordes de la
-note à l'unisson, soit à l'oreille, soit visuellement les autres
-cordes étant étouffées, enfin vérifier à l'oreille l'unisson de
-toutes les cordes de la note jouée pour avoir une note qui dure dans
-le temps et soit sans vibrato audible.</font></p>
+mono-corde basse peut être excitée avec son marteau ; la note ayant
+deux et trois cordes peut être excitée avec son marteau plus
+étouffoirs, ou directement avec un onglet. Pour la note bi- et
+tri-cordes, seule la corde à accorder doit être excitée et les
+autres cordes étouffées pour <b>n'avoir qu'une seule corde vibrant
+à la fois</b><span style="font-weight: normal"> ; </span>choisir la
+corde de référence et étouffer les autres, la régler à la bonne
+fréquence, inutile de chercher à avoir une précision inférieure
+au 1/10 de Hz pour la corde de référence le résultat sera déjà
+parfait. Puis, régler les autres cordes de la note à l'unisson,
+soit à l'oreille, soit visuellement les autres cordes étant
+étouffées, enfin vérifier à l'oreille l'unisson de toutes les
+cordes de la note jouée pour avoir une note qui dure dans le temps
+et soit sans vibrato audible.</font></p>
 <p style="margin-bottom: 0cm"><br/>
 
 </p>
@@ -1480,7 +1481,7 @@ de l'instrument.</font></p>
 <p style="margin-bottom: 0cm"><font face="Arial, sans-serif">Remarque
 : les cordes libres des notes aiguës peuvent entrer en résonance
 sympathique et perturber les mesures, mais dans la plupart des cas
-leur niveau sonore reste faible et ne gêne pas l'accordage.</font></p>
+leur niveau sonore reste faible et ne gêne pas l'accordage du piano.</font></p>
 <h3 class="western"><a name="__RefHeading___Toc105448_3142432121"></a>
 <font face="Arial, sans-serif">4.1.1</font><font face="Arial, sans-serif">Réglage
 de la tension des cordes</font></h3>
@@ -1507,8 +1508,8 @@ d'obtenir la hauteur de note exacte uniquement en faisant tourner la
 cheville d'accord. L'accordeur obtient la hauteur de note finale en
 fléchissant légèrement la cheville d'accord, ce qui aide aussi à
 caler la cheville d'accord dans le sommier de chevilles. De plus, la
-tension de la corde de piano tend à faire baisser la hauteur de la
-note. Il faut donc toujours approcher la hauteur de note exacte en
+tension de la corde de piano tend à faire baisser la fréquence de
+la note. Il faut donc toujours approcher la hauteur de note exacte en
 partant d'une hauteur de note légèrement plus basse.</font></p>
 <p><br/>
 <br/>
@@ -1549,8 +1550,8 @@ plus près dès le début ni à recommencer en cas de dépassement
 important. Cette méthode peut faire gagner du temps, mais elle ne
 fonctionne pas sur les pianos où la corde de piano glisse trop
 facilement : la hauteur de la note remonte alors rapidement au-dessus
-de la hauteur de note exacte et déséquilibre l'accord, ce qui gêne
-vite le musicien.</font></p>
+de la hauteur de note exacte et déséquilibre l'accordage, ce qui
+gêne vite le musicien.</font></p>
 <p><br/>
 <br/>
 
@@ -1577,7 +1578,7 @@ duo</font></h3>
 référence aussi appelée &quot;tempérament&quot; par les
 anglophones, c'est commencer par accorder le {LA-440Hz} ou {A4-440Hz}
 avec le diapason, puis accorder les notes proches en écoutant les
-battements, et propager ainsi l'accord vers les notes extrêmes
+battements, et propager ainsi l'accordage vers les notes extrêmes
 basses et extrêmes aiguës.</font></p>
 <p><font face="Arial, sans-serif">Les accordeurs puristes accordent à
 l'oreille avec une précision améliorée grâce à la technique de
@@ -1587,7 +1588,7 @@ la note 440Hz sera parfaitement accordée quand elle produira avec
 chacun des deux diapasons un battement audible identique et donc égal
 à 4Hz. Le ViGAPhone offre cette option sous le nom de &quot;Duo
 Fréquence d'accord&quot; qui peut servir à accorder toutes les
-notes de références.</font></p>
+notes de référence.</font></p>
 <h2 class="western"><a name="__RefHeading___Toc7671_3761239803"></a><font face="Arial, sans-serif">4.2</font><font face="Arial, sans-serif">Réduire
 les battements inharmoniques</font></h2>
 <p><font face="Arial, sans-serif">Les instruments comme le piano ont
