@@ -31,7 +31,7 @@ Built to Last. 100% Human-Engineered. Zero AI.
       • <a href="#manuel-utilisateur">Manuel utilisateur</a><br>
       • <a href="#Licen-fr">Licence d'utilisation</a><br>
       • <a href="#Installation-fr">Installation de l'App</a><br>
-      • <a href="#UserRegist-en">Enregistrement de l'utilisateur</a>
+      • <a href="#UserRegist-fr">Enregistrement de l'utilisateur</a>
     </td>
   </tr>
 </table>
