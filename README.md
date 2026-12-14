@@ -165,6 +165,7 @@ Creations made with ViGAPhone can be saved, archived, and shared, ensuring the p
 
 ---
 <p id="licen-en"></p>
+
 ## 🔐 Licensing
 
 ViGAPhone is distributed as a binary-only application. No source code is provided.
@@ -237,7 +238,7 @@ Check: " Windows Security > Virus & threat protection > Protection history " , f
 ---
 <p id="UserRegist-en"></p>
 
-## 🔐 User registration
+### 🔐 User registration
 
 User registration takes place on the application's website: https://vigaphone.vigaworld.com/userregist
 (The service is free to use while the registration procedure is being implemented.)
