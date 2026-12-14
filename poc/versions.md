@@ -1,8 +1,10 @@
 ---
 ---
+
 # ViGAPhone Synth Lab — What's new? / Quoi de neuf ?
 
-## 2.0.0_beta2 Revolution
+## 2.0.0_beta3 Revolution
+
 ### English
 R2.0.0 Revolution
 - Session management with automatic save and recovery in case of an unexpected app stop
@@ -14,6 +16,12 @@ R2.0.0 Revolution
 - "Tuning Quality" curve
 - Temperament grammar: by default, an octave contains 12 notes and specifying intervals is no longer required—only the minus sign (-) reverses direction
 - Rendered piano keyboard serving as the baseline for curve plotting and note selection, with visual status indicators (held-down keys, memorized chords, measured inharmonicity, etc.)
+beta3
+- new button on the "Text" screen to copy the content to the clipboard
+- the Escape/Back key now always stops the current command and returns to the graphics screen, while triggering an "All Notes Off" and clearing any note selection
+- "ANOff" button removed
+- the display of information for the current instrument now indicates the number of defined waveforms
+Fixed an Android bug where digits from the Microsoft keyboard were not being received
 
 ### Français
 R2.0.0 Révolution
@@ -26,6 +34,12 @@ R2.0.0 Révolution
 - courbe de Qualité d'accordage
 - grammaire du tempérament , par défaut l'octave comprend 12 notes et il est inutile de préciser la distance, seul le signe - inverse la distance
 - dessin d'un clavier de piano comme base du tracer des courbes et pour choisir la note courante, avec information sur l'état des notes (touches basses, accord mémorisé, inharmonicité mesurée, etc)
+beta3
+- nouveau bouton dans l'écran "Texte" pour copier le contenu dans le presse-papier
+- touche Escape/Back finit toujours par arrêter la commande en cours et ramener dans l'écran graphique, en faisant un "All Notes off" et en effaçant la sélection de notes
+- bouton ANOff supprimé
+- l'affichage des informations sur l'Instrument en cours indique le nombre d'ondes définies
+Correction d'un bogue Android qui ne recevait pas les chiffres du clavier Microsoft
 
 
 ## 1.6.2
