@@ -236,12 +236,14 @@ Check: " Windows Security > Virus & threat protection > Protection history " , f
 	● Run the shell script: ```bash ./install.sh```  
 
 ---
+
 <p id="UserRegist-en"></p>
 
-### 🔐 User registration
+## 🔐 User registration
 
 User registration takes place on the application's website: https://vigaphone.vigaworld.com/userregist
 (The service is free to use while the registration procedure is being implemented.)
+
 ---
 
 ### 🌐 Language Selection
