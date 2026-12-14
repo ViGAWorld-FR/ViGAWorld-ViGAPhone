@@ -172,6 +172,8 @@ ViGAPhone is distributed as a binary-only application. No source code is provide
 
 Use of the ViGAPhone software in a professional context requires obtaining an individual license from [https://vigaphone.vigaworld.com](https://vigaphone.vigaworld.com). Each license is linked to a registered user and his operating system. Redistribution, reverse engineering, or modification is strictly prohibited.
 
+Read the full text of the license in the user manual; using the application constitutes full and complete acceptance of the terms of use.
+
 ---
 
 ## 📫 Contact
@@ -373,6 +375,8 @@ ViGAPhone est distribué uniquement sous forme binaire. Aucun accès au code sou
 L’utilisation du logiciel ViGAPhone dans un cadre professionnel nécessite l’obtention d’une licence individuelle via [https://vigaphone.vigaworld.com](https://vigaphone.vigaworld.com). Chaque licence est liée à un utilisateur enregistré et à son système d'exploitation.
 
 Toute redistribution, ingénierie inverse ou modification est strictement interdite.
+
+Lire le texte complet de la licence dans le manuel utilisateur, utiliser l'application vaut acceptation pleine et entière des conditions d'utilisation.
 
 ## 📫 Contact
 
