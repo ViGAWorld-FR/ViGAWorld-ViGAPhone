@@ -236,6 +236,9 @@ Check: " Windows Security > Virus & threat protection > Protection history " , f
 
 ---
 <p id="UserRegist-en"></p>
+
+## 🔐 User registration
+
 User registration takes place on the application's website: https://vigaphone.vigaworld.com/userregist
 (The service is free to use while the registration procedure is being implemented.)
 ---
@@ -429,6 +432,8 @@ Vérifier: "Sécurité Windows > Protection contre les virus et menaces > Histor
 
 ---
 <p id="UserRegist-fr"></p>
+## 🔐 Enregistrement de l'utilisateur
+
 L'enregistrement de l'utilisateur se fait sur le site web de l'application : https://vigaphone.vigaworld.com/userregist
 (l'usage est libre tant que la procédure d'enregistrement n'est pas implémentée)
 
