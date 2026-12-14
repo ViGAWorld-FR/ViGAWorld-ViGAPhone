@@ -22,12 +22,16 @@ Built to Last. 100% Human-Engineered. Zero AI.
     <td align="left">
       • <a href="#short-presentation">Short presentation</a><br>
       • <a href="#user-manual">User manual</a><br>
+      • <a href="#Licen-en">Licensing</a>
       • <a href="#Installation-en">App installation</a>
+      • <a href="#UserRegist-en">User registration</a>
     </td>
     <td align="left">
       • <a href="#courte-présentation">Courte présentation</a><br>
       • <a href="#manuel-utilisateur">Manuel utilisateur</a><br>
+      • <a href="#Licen-fr">Licence d'utilisation</a>
       • <a href="#Installation-fr">Installation de l'App</a>
+      • <a href="#UserRegist-en">Enregistrement de l'utilisateur</a>
     </td>
   </tr>
 </table>
@@ -160,12 +164,12 @@ Creations made with ViGAPhone can be saved, archived, and shared, ensuring the p
 - The audio engine is exceptionally powerful—arguably the most efficient in the world. It can run on computers that are 15 years old and handle tens of thousands of waves in real time without overloading the system. It performs pure additive synthesis using sine waves, or blends them with complex computed or sampled waveforms, offering infinite creative possibilities and an extreme sonic richness.
 
 ---
-
+<p id="licen-en"></p>
 ## 🔐 Licensing
 
 ViGAPhone is distributed as a binary-only application. No source code is provided.
 
-Use of the ViGAPhone software in a professional context requires obtaining an individual license from [https://vigaworld.com](https://vigaworld.com). Each license is linked to a registered user and his operating system. Redistribution, reverse engineering, or modification is strictly prohibited.
+Use of the ViGAPhone software in a professional context requires obtaining an individual license from [https://vigaphone.vigaworld.com](https://vigaphone.vigaworld.com). Each license is linked to a registered user and his operating system. Redistribution, reverse engineering, or modification is strictly prohibited.
 
 ---
 
@@ -173,8 +177,8 @@ Use of the ViGAPhone software in a professional context requires obtaining an in
 
 For licensing or support inquiries:
 
-- Website: [https://vigaworld.com](https://vigaworld.com)
-- Email: [contactnotcopythis@vigaworld.com]
+- Website: [https://vigaphone.vigaworld.com](https://vigaphone.vigaworld.com)
+- Email: [contact notcopythis@vigaworld.com]
 
 
 <p id="user-manual"></p>
@@ -230,7 +234,10 @@ Check: " Windows Security > Virus & threat protection > Protection history " , f
 	● Navigate to the `installOnLinuxUser` directory.  
 	● Run the shell script: ```bash ./install.sh```  
 
-
+---
+<p id="UserRegist-en"></p>
+User registration takes place on the application's website: https://vigaphone.vigaworld.com/userregist
+(The service is free to use while the registration procedure is being implemented.)
 ---
 
 ### 🌐 Language Selection
@@ -351,11 +358,12 @@ Les instruments créés avec ViGAPhone peuvent être enregistrés, archivés et 
 - fonctionne sur: Android10+, Windows10+, Linux Jack/ALSA.
 - Le moteur audio est extrêmement performant, sans doute le plus performant au monde. Il peut fonctionner sur des ordinateurs de 15 ans d'âge et gérer plusieurs dizaines de milliers d'ondes en temps réel sans saturer le système. Il fait de la synthèse additive pure avec des ondes sinusoïdales, ou mixer avec des ondes complexes calculées ou échantillonnées offrant une infinité de possibilités et une richesse sonore extrême.
 
-## 🔐 Licence
+<p id="licen-fr"></p>
+## 🔐 Licence d'utilisation
 
 ViGAPhone est distribué uniquement sous forme binaire. Aucun accès au code source n’est fourni.
 
-L’utilisation du logiciel ViGAPhone dans un cadre professionnel nécessite l’obtention d’une licence individuelle via [https://vigaworld.com](https://vigaworld.com). Chaque licence est liée à un utilisateur enregistré et à son système d'exploitation.
+L’utilisation du logiciel ViGAPhone dans un cadre professionnel nécessite l’obtention d’une licence individuelle via [https://vigaphone.vigaworld.com](https://vigaphone.vigaworld.com). Chaque licence est liée à un utilisateur enregistré et à son système d'exploitation.
 
 Toute redistribution, ingénierie inverse ou modification est strictement interdite.
 
@@ -363,8 +371,8 @@ Toute redistribution, ingénierie inverse ou modification est strictement interd
 
 For licensing or support inquiries:
 
-- Website: [https://vigaworld.com](https://vigaworld.com)
-- Email: [contactnotcopythis@vigaworld.com]
+- Website: [https://vigaphone.vigaworld.com](https://vigaphone.vigaworld.com)
+- Email: [contact notcopythis@vigaworld.com]
 
 <p id="manuel-utilisateur"></p>
 
@@ -418,6 +426,11 @@ Vérifier: "Sécurité Windows > Protection contre les virus et menaces > Histor
 	● Dézippez l'archive.  
 	● Allez dans le répertoire `installOnLinuxUser`  
 	● Lancez le script d'installation : ```bash ./install.sh```
+
+---
+<p id="UserRegist-fr"></p>
+L'enregistrement de l'utilisateur se fait sur le site web de l'application : https://vigaphone.vigaworld.com/userregist
+(l'usage est libre tant que la procédure d'enregistrement n'est pas implémentée)
 
 ---
 
