@@ -1,6 +1,6 @@
 <h1 align="center">ViGAPhone Synth Lab: New Living Physical-Modeling Synthesizer, Instrument Piano Tuner, MIDI-MPE application and VST3 plugin, Sound and Timbre Spectral Analyzer and more...</h1>
 <p align="center">
-Built to Last. 100% Human-Engineered. Zero AI.
+Built to Last. 100% Human-Engineered, Zero AI.
 </p>
 
 <p align="center">
@@ -77,7 +77,7 @@ ViGAPhone relies on **pure physical modeling** rather than static audio samples:
 
 By uniting spectral analysis, precision electronic tuning, timbre reproduction, and real-time physical-modeling synthesis in a single application, ViGAPhone naturally extends the technician's craft into the musician's expression—because every piano tuner loves to play the result of their work, and every musician gains from exploring the living physics of their instrument.
 
-**Developed by a former software engineer and piano technician**, the entire application is crafted in pure C++ with no external libraries and no AI-driven code generation—ensuring complete mastery of the codebase, rock-solid stability, ultra-low latency, minimal power consumption, and long-term maintainability.
+**Developed by a former software engineer and piano technician**, the entire architecture, acoustic engine, and UI design are 100% human-engineered (Zero AI design), crafted in pure C++ with no external libraries—ensuring complete mastery of the codebase, rock-solid stability, ultra-low latency, minimal power consumption, and long-term maintainability.
 
 - ViGAPhone high precision any instrument and piano Electronic Tuning Device / accordeur électronique haute précision de piano et tout instrument
 
@@ -289,7 +289,7 @@ ViGAPhone repose sur la **modélisation physique pure** plutôt que sur des éch
 
 En réunissant dans une même application l'analyse spectrale, l'accordage électronique de précision, la reproduction de timbre et la synthèse par modélisation physique, ViGAPhone prolonge naturellement le geste du technicien vers celui du musicien — parce que chaque accordeur aime faire sonner et jouer le résultat de son travail, et que chaque musicien gagne à explorer la physique vivante de son instrument.
 
-**Développée par un ancien ingénieur logiciel et technicien du piano**, l'intégralité de l'application est écrite en C++ pur, sans bibliothèques externes et sans code généré par IA — garantissant une maîtrise totale du code, une stabilité à toute épreuve, une latence ultra-faible, une faible consommation d'énergie et une pérennité à long terme.
+**Développé par un ancien ingénieur logiciel et technicien de piano**, l’ensemble de l’architecture, du moteur acoustique et de l’interface utilisateur est le fruit d’une conception 100% humaine (sans aucune intervention de l’IA). Le logiciel a été élaboré en pur C++, sans recours à des bibliothèques externes, garantissant ainsi une maîtrise totale du code source, une stabilité à toute épreuve, une latence extrêmement faible, une consommation d’énergie minimale et une maintenabilité à long terme.
 
 - ViGAPhone : accordeur électronique haute précision de piano et tout instrument
 
