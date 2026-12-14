@@ -164,7 +164,7 @@ Creations made with ViGAPhone can be saved, archived, and shared, ensuring the p
 - The audio engine is exceptionally powerful—arguably the most efficient in the world. It can run on computers that are 15 years old and handle tens of thousands of waves in real time without overloading the system. It performs pure additive synthesis using sine waves, or blends them with complex computed or sampled waveforms, offering infinite creative possibilities and an extreme sonic richness.
 
 ---
-<p id="licen-en"></p>
+<p id="Licen-en"></p>
 
 ## 🔐 Licensing
 
@@ -366,7 +366,7 @@ Les instruments créés avec ViGAPhone peuvent être enregistrés, archivés et 
 - fonctionne sur: Android10+, Windows10+, Linux Jack/ALSA.
 - Le moteur audio est extrêmement performant, sans doute le plus performant au monde. Il peut fonctionner sur des ordinateurs de 15 ans d'âge et gérer plusieurs dizaines de milliers d'ondes en temps réel sans saturer le système. Il fait de la synthèse additive pure avec des ondes sinusoïdales, ou mixer avec des ondes complexes calculées ou échantillonnées offrant une infinité de possibilités et une richesse sonore extrême.
 
-<p id="licen-fr"></p>
+<p id="Licen-fr"></p>
 
 ## 🔐 Licence d'utilisation
 
