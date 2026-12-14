@@ -363,6 +363,7 @@ Les instruments créés avec ViGAPhone peuvent être enregistrés, archivés et 
 - Le moteur audio est extrêmement performant, sans doute le plus performant au monde. Il peut fonctionner sur des ordinateurs de 15 ans d'âge et gérer plusieurs dizaines de milliers d'ondes en temps réel sans saturer le système. Il fait de la synthèse additive pure avec des ondes sinusoïdales, ou mixer avec des ondes complexes calculées ou échantillonnées offrant une infinité de possibilités et une richesse sonore extrême.
 
 <p id="licen-fr"></p>
+
 ## 🔐 Licence d'utilisation
 
 ViGAPhone est distribué uniquement sous forme binaire. Aucun accès au code source n’est fourni.
@@ -433,6 +434,7 @@ Vérifier: "Sécurité Windows > Protection contre les virus et menaces > Histor
 
 ---
 <p id="UserRegist-fr"></p>
+
 ## 🔐 Enregistrement de l'utilisateur
 
 L'enregistrement de l'utilisateur se fait sur le site web de l'application : https://vigaphone.vigaworld.com/userregist
