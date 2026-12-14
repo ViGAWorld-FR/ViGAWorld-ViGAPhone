@@ -190,7 +190,7 @@ For licensing or support inquiries:
 
 <p id="Installation-en"></p>
 
-## 🛠️ Installation
+## 🛠️ App installation
 
 ### <img src="https://cdn.simpleicons.org/android/3DDC84" width="20" height="20" /> Android / ChromeOS
 
@@ -389,7 +389,7 @@ For licensing or support inquiries:
 
 <p id="Installation-fr"></p>
 
-## 🛠️ Installation
+## 🛠️ Installation de l'app
 
 ### <img src="https://cdn.simpleicons.org/android/3DDC84" width="20" height="20" /> Android / ChromeOS
 
