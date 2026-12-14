@@ -22,15 +22,15 @@ Built to Last. 100% Human-Engineered. Zero AI.
     <td align="left">
       • <a href="#short-presentation">Short presentation</a><br>
       • <a href="#user-manual">User manual</a><br>
-      • <a href="#Licen-en">Licensing</a>
-      • <a href="#Installation-en">App installation</a>
+      • <a href="#Licen-en">Licensing</a><br>
+      • <a href="#Installation-en">App installation</a><br>
       • <a href="#UserRegist-en">User registration</a>
     </td>
     <td align="left">
       • <a href="#courte-présentation">Courte présentation</a><br>
       • <a href="#manuel-utilisateur">Manuel utilisateur</a><br>
-      • <a href="#Licen-fr">Licence d'utilisation</a>
-      • <a href="#Installation-fr">Installation de l'App</a>
+      • <a href="#Licen-fr">Licence d'utilisation</a><br>
+      • <a href="#Installation-fr">Installation de l'App</a><br>
       • <a href="#UserRegist-en">Enregistrement de l'utilisateur</a>
     </td>
   </tr>
