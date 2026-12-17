@@ -16,8 +16,9 @@ R2.0.0 Revolution
 - "Tuning Quality" curve
 - Temperament grammar: by default, an octave contains 12 notes and specifying intervals is no longer required—only the minus sign (-) reverses direction
 - Rendered piano keyboard serving as the baseline for curve plotting and note selection, with visual status indicators (held-down keys, memorized chords, measured inharmonicity, etc.)
+
 beta3
-- new button in the "Text" screen to copy its content to the clipboard
+- Added a copy-to-clipboard button in the "Text" screen
 - the Escape/Back key now always stops the current activity and returns to the graphics screen, while triggering an "All Notes Off" and clearing any note selection
 - "ANOff" button removed
 - Current Instrument information now displays the number of measured waves
@@ -34,8 +35,9 @@ R2.0.0 Révolution
 - courbe de Qualité d'accordage
 - grammaire du tempérament , par défaut l'octave comprend 12 notes et il est inutile de préciser la distance, seul le signe - inverse la distance
 - dessin d'un clavier de piano comme base du tracer des courbes et pour choisir la note courante, avec information sur l'état des notes (touches basses, accord mémorisé, inharmonicité mesurée, etc)
+
 beta3
-- nouveau bouton dans l'écran "Texte" pour copier le contenu dans le presse-papier
+- Ajout d'un bouton de "copie dans le presse-papier" sur l'écran "Texte"
 - touche Escape/Back finit toujours par arrêter l'activité en cours et ramener dans l'écran graphique, en faisant un "All Notes off" et en effaçant la sélection de notes
 - bouton ANOff supprimé
 - l'affichage des informations sur l'Instrument en cours indique le nombre d'ondes mesurées
