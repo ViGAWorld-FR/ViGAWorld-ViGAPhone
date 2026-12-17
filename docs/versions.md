@@ -41,7 +41,7 @@ beta3
 - touche Escape/Back finit toujours par arrêter l'activité en cours et ramener dans l'écran graphique, en faisant un "All Notes off" et en effaçant la sélection de notes
 - bouton ANOff supprimé
 - l'affichage des informations sur l'Instrument en cours indique le nombre d'ondes mesurées
-- aorrection d'un bogue Android, les chiffres du clavier Microsoft n'étaient pas reçus
+- correction d'un bogue Android, les chiffres du clavier Microsoft n'étaient pas reçus
 
 
 ## 1.6.2
