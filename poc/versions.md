@@ -22,7 +22,7 @@ beta3
 - The Escape/Back key now always stops the current activity and returns to the graphics screen, while triggering an "All Notes Off" and clearing any note selection
 - "ANOff" button removed
 - Current Instrument information now displays the number of measured waves
-- Fixed an Android bug where numbers from the Microsoft keyboard were not received
+- Fixed an Android bug where digits from the Microsoft keyboard were not received
 
 ### Français
 R2.0.0 Révolution
