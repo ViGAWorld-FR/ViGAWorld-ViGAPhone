@@ -19,7 +19,7 @@ R2.0.0 Revolution
 
 beta3
 - Added a copy-to-clipboard button in the "Text" screen
-- the Escape/Back key now always stops the current activity and returns to the graphics screen, while triggering an "All Notes Off" and clearing any note selection
+- The Escape/Back key now always stops the current activity and returns to the graphics screen, while triggering an "All Notes Off" and clearing any note selection
 - "ANOff" button removed
 - Current Instrument information now displays the number of measured waves
 - Fixed an Android bug where numbers from the Microsoft keyboard were not received
@@ -37,11 +37,11 @@ R2.0.0 Révolution
 - dessin d'un clavier de piano comme base du tracer des courbes et pour choisir la note courante, avec information sur l'état des notes (touches basses, accord mémorisé, inharmonicité mesurée, etc)
 
 beta3
-- Ajout d'un bouton de "copie dans le presse-papier" sur l'écran "Texte"
+- ajout d'un bouton de "copie dans le presse-papier" sur l'écran "Texte"
 - touche Escape/Back finit toujours par arrêter l'activité en cours et ramener dans l'écran graphique, en faisant un "All Notes off" et en effaçant la sélection de notes
 - bouton ANOff supprimé
 - l'affichage des informations sur l'Instrument en cours indique le nombre d'ondes mesurées
-- Correction d'un bogue Android, les chiffres du clavier Microsoft n'étaient pas reçus
+- aorrection d'un bogue Android, les chiffres du clavier Microsoft n'étaient pas reçus
 
 
 ## 1.6.2
