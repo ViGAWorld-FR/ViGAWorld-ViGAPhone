@@ -17,11 +17,11 @@ R2.0.0 Revolution
 - Temperament grammar: by default, an octave contains 12 notes and specifying intervals is no longer required—only the minus sign (-) reverses direction
 - Rendered piano keyboard serving as the baseline for curve plotting and note selection, with visual status indicators (held-down keys, memorized chords, measured inharmonicity, etc.)
 beta3
-- new button on the "Text" screen to copy the content to the clipboard
+- new button in the "Text" screen to copy its content to the clipboard
 - the Escape/Back key now always stops the current activity and returns to the graphics screen, while triggering an "All Notes Off" and clearing any note selection
 - "ANOff" button removed
-- the display of information for the current instrument now indicates the number of defined waveforms
-Fixed an Android bug where digits from the Microsoft keyboard were not being received
+- Current Instrument information now displays the number of measured waves
+- Fixed an Android bug where numbers from the Microsoft keyboard were not received
 
 ### Français
 R2.0.0 Révolution
@@ -38,8 +38,8 @@ beta3
 - nouveau bouton dans l'écran "Texte" pour copier le contenu dans le presse-papier
 - touche Escape/Back finit toujours par arrêter l'activité en cours et ramener dans l'écran graphique, en faisant un "All Notes off" et en effaçant la sélection de notes
 - bouton ANOff supprimé
-- l'affichage des informations sur l'Instrument en cours indique le nombre d'ondes définies
-Correction d'un bogue Android qui ne recevait pas les chiffres du clavier Microsoft
+- l'affichage des informations sur l'Instrument en cours indique le nombre d'ondes mesurées
+- Correction d'un bogue Android, les chiffres du clavier Microsoft n'étaient pas reçus
 
 
 ## 1.6.2
