@@ -18,7 +18,7 @@ R2.0.0 Revolution
 - Rendered piano keyboard serving as the baseline for curve plotting and note selection, with visual status indicators (held-down keys, memorized chords, measured inharmonicity, etc.)
 beta3
 - new button on the "Text" screen to copy the content to the clipboard
-- the Escape/Back key now always stops the current command and returns to the graphics screen, while triggering an "All Notes Off" and clearing any note selection
+- the Escape/Back key now always stops the current activity and returns to the graphics screen, while triggering an "All Notes Off" and clearing any note selection
 - "ANOff" button removed
 - the display of information for the current instrument now indicates the number of defined waveforms
 Fixed an Android bug where digits from the Microsoft keyboard were not being received
@@ -36,7 +36,7 @@ R2.0.0 Révolution
 - dessin d'un clavier de piano comme base du tracer des courbes et pour choisir la note courante, avec information sur l'état des notes (touches basses, accord mémorisé, inharmonicité mesurée, etc)
 beta3
 - nouveau bouton dans l'écran "Texte" pour copier le contenu dans le presse-papier
-- touche Escape/Back finit toujours par arrêter la commande en cours et ramener dans l'écran graphique, en faisant un "All Notes off" et en effaçant la sélection de notes
+- touche Escape/Back finit toujours par arrêter l'activité en cours et ramener dans l'écran graphique, en faisant un "All Notes off" et en effaçant la sélection de notes
 - bouton ANOff supprimé
 - l'affichage des informations sur l'Instrument en cours indique le nombre d'ondes définies
 Correction d'un bogue Android qui ne recevait pas les chiffres du clavier Microsoft
